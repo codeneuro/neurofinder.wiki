@@ -35,5 +35,21 @@ Finding axons / dendrites - block methods may work well, but need different merg
 Incorporate motion correction into source extraction
 Estimate z-motion for timeseries	
 
+------------------------------------------------------------------------------------------------------------
 
+Ground truth & evaluation metrics
+
+Ground truth:
+	Manually chosen centroids + ridge finding algorithm. One for filled neurons, one for donuts.
+
+Metrics based on centroids, pixel overlap, and F trace.
+
+Centroid: Distance metric
+     Binarized if under 
+		
+Pixel overlap: % overlap if the values are binary
+		Cross correlation
+
+F trace evaluation:
+	Correlation to ground truth F trace
 
