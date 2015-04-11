@@ -1,6 +1,6 @@
 #Welcome to the neurofinder wiki!
 
-###Discussion on source output format:
+####Discussion on source output format:
 -	3D datasets have 3 number in “coordinates”
 -	Bounding box can be user specified to be larger than max / min coordinates if desired
 -	Neuropil can be represented as either: negative numbers in “values”, or as two sources files with matched id numbers, one neuropil, one neurons.
