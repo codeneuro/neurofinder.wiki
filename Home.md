@@ -1,6 +1,6 @@
 #Welcome to the neurofinder wiki!
 
-#####Discussion on source output format:
+####Discussion on source output format:
 -	3D datasets have 3 number in “coordinates”
 -	Bounding box can be user specified to be larger than max / min coordinates if desired
 -	Neuropil can be represented as either: negative numbers in “values”, or as two sources files with matched id numbers, one neuropil, one neurons.
@@ -11,14 +11,14 @@ Source extraction algorithms should be submitted with a transform function speci
 
 ------------------------------------------------------------------------------------------------------------
 
-Merging and blocks:
+####Merging and blocks:
 Feed arbitrary list of block centers and sizes
 Force block to return at most one source
 Blocks size and merging function should be parameterized.
 String together feature methods, block methods and merging in a modular fashion
 ------------------------------------------------------------------------------------------------------------
 
-Evaluate metrics:
+####Evaluate metrics:
 Metric should treat negative values corresponding to neuropil appropriately 
 Evaluate different portions of the algorithms separately.
 i.e. did you return the right number of neurons per block
@@ -28,7 +28,7 @@ Evaluate on F trace.
 
 ------------------------------------------------------------------------------------------------------------
 
-For the future:
+####For the future:
 Df/f to spikes
 Cross-day merging (do you find same neurons?)
 Finding axons / dendrites - block methods may work well, but need different merging function
@@ -37,7 +37,7 @@ Estimate z-motion for timeseries
 
 ------------------------------------------------------------------------------------------------------------
 
-Ground truth & evaluation metrics
+####Ground truth & evaluation metrics
 
 Ground truth:
 	Manually chosen centroids + ridge finding algorithm. One for filled neurons, one for donuts.
