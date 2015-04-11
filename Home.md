@@ -1,4 +1,4 @@
-Welcome to the neurofinder wiki!
+#Welcome to the neurofinder wiki!
 
 Discussion on source output format:
 -	3D datasets have 3 number in “coordinates”
