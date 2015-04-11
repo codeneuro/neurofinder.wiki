@@ -24,7 +24,7 @@
 ------------------------------------------------------------------------------------------------------------
 
 #### Evaluation metrics:
-- Metrics based on centroids, pixel overlap, and fluorescence trace.
+Metrics based on centroids, pixel overlap, and fluorescence trace.
 
 ##### Centroid:
 - Distance to ground truth
