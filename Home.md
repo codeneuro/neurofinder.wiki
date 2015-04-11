@@ -21,34 +21,35 @@
 ####Ground truth
 - Manually chosen centroids + ridge finding algorithm. One for filled neurons, one for donuts.
 
-
 ------------------------------------------------------------------------------------------------------------
 
-####Evaluation metrics:
-- Metrics based on centroids, pixel overlap, and F trace.
+#### Evaluation metrics:
+- Metrics based on centroids, pixel overlap, and fluorescence trace.
 
-#####Centroid:
+##### Centroid:
 - Distance to ground truth
-- Binary if under distance threshold
+- Binary value if under distance threshold
 		
-Pixel overlap: % overlap if the values are binary
-		Cross correlation
+##### Pixel overlap:
+- % overlap if the values of thresholded values
+- Cross correlation if weighted values
 
-F trace evaluation:
-	Correlation to ground truth F trace
+##### Fluorescence trace evaluation:
+- Correlation to ground truth fluorescence trace
+
+Want to assign a quality metric to sources - high confidence, low confidence	
 
 Metric should treat negative values corresponding to neuropil appropriately 
 Evaluate different portions of the algorithms separately.
 i.e. did you return the right number of neurons per block
 i.e. starting with the right centers do you find the right boundaries
-Evaluate on F trace.
-	Assign quality metric to sources - high confidence, low confidence	
 
 ------------------------------------------------------------------------------------------------------------
 
 ####For the future:
-Df/f to spikes
+Df/f to spike conversion
 Cross-day merging (do you find same neurons?)
 Finding axons / dendrites - block methods may work well, but need different merging function
 Incorporate motion correction into source extraction
+Incorporate detrending
 Estimate z-motion for timeseries	
