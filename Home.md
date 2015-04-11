@@ -40,16 +40,24 @@ Metrics based on centroids, pixel overlap, and fluorescence trace.
 Want to assign a quality metric to sources - high confidence, low confidence	
 
 Metric should treat negative values corresponding to neuropil appropriately 
+
 Evaluate different portions of the algorithms separately.
+
 i.e. did you return the right number of neurons per block
+
 i.e. starting with the right centers do you find the right boundaries
 
 ------------------------------------------------------------------------------------------------------------
 
 ####For the future:
 Df/f to spike conversion
+
 Cross-day merging (do you find same neurons?)
+
 Finding axons / dendrites - block methods may work well, but need different merging function
+
 Incorporate motion correction into source extraction
+
 Incorporate detrending
+
 Estimate z-motion for timeseries	
