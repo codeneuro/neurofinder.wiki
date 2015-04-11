@@ -15,6 +15,7 @@
 - Transform function will do neuropil subtraction if desired
 - Transform function will do temporal unmixing between overlapping sources if desired.
 - String together feature, methods, merging, and transforms in a modular fashion.
+
 ------------------------------------------------------------------------------------------------------------
 
 ####Ground truth
