@@ -1,21 +1,20 @@
 #Welcome to the neurofinder wiki!
 
 ####Discussion on source output format:
--	3D datasets have 3 number in “coordinates”
+-	3D datasets have 3 numbers in “coordinates”
 -	Bounding box can be user specified to be larger than max / min coordinates if desired
 -	Neuropil can be represented as either: negative numbers in “values”, or as two sources files with matched id numbers, one neuropil, one neurons.
--	Transform function will do neuropil subtraction if desired
--	Transform function will do temporal unmixing between overlapping sources if desired.
-
-Source extraction algorithms should be submitted with a transform function specified
 
 ------------------------------------------------------------------------------------------------------------
 
-####Merging and blocks:
-Feed arbitrary list of block centers and sizes.
-Force block to return at most one source.
-Blocks size and merging function should be parameterized.
-String together feature methods, block methods and merging in a modular fashion.
+####Merging, blocks, and transforms:
+- Feed arbitrary list of block centers and sizes.
+- Force block to return at most one source.
+- Blocks size and merging function should be parameterized.
+- String together feature methods, block methods and merging in a modular fashion.
+- Source extraction algorithms should be submitted with a transform function specified
+- Transform function will do neuropil subtraction if desired
+- Transform function will do temporal unmixing between overlapping sources if desired.
 
 ------------------------------------------------------------------------------------------------------------
 
