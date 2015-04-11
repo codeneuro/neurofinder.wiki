@@ -42,9 +42,7 @@ Want to assign a quality metric to sources - high confidence, low confidence
 Metric should treat negative values corresponding to neuropil appropriately 
 
 Evaluate different portions of the algorithms separately.
-
 i.e. did you return the right number of neurons per block
-
 i.e. starting with the right centers do you find the right boundaries
 
 ------------------------------------------------------------------------------------------------------------
