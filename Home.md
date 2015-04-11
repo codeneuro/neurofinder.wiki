@@ -14,8 +14,9 @@ Source extraction algorithms should be submitted with a transform function speci
 ####Merging and blocks:
 Feed arbitrary list of block centers and sizes
 Force block to return at most one source
-Blocks size and merging function should be parameterized.
+Blocks size and merging function should be parameterized
 String together feature methods, block methods and merging in a modular fashion
+
 ------------------------------------------------------------------------------------------------------------
 
 ####Evaluate metrics:
